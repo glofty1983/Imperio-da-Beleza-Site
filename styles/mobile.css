@@ -1,0 +1,78 @@
+
+
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+@media screen and (max-width: 630px){
+  /*        MENU HAmBURGUER */
+  
+  header nav#nav-esquerda{
+    justify-content: space-between;
+  }
+  header nav#nav-esquerda ul#icone-menu{
+    display: flex;
+  }
+  header nav#nav-esquerda ul#icone-menu{
+    display: flex;
+  }
+  header nav#nav-esquerda ul#icone-menu li#menuX{
+    display: none;
+  }
+
+  header nav#nav-esquerda ul#menu-principal{
+    flex-direction: column;
+    width: 80%;
+    height: 85vh;
+    background: linear-gradient(rgba(4,157,217) 0%, rgba(54,176,224) 45%, rgba(60,179,113, .9) 100%);
+    padding-top: .5rem;
+    position: absolute;
+    top: 9.3rem;
+    right: 0;
+    z-index: 999;
+
+    display: none;
+  }
+
+  header nav#nav-esquerda ul#menu-principal li{
+    margin: .5rem;
+    margin-left: 1rem;
+  }
+
+  header nav#nav-esquerda ul#menu-principal li a{
+    font-size: 120%;
+
+
+  }
+
+
+
+    
+}
+
+header{
+  background: linear-gradient(rgba(0, 0, 0,0.9), rgba(0, 0, 0,0.5)) , url('../images/HeaderCapa1.jpg');
+  background-repeat: no-repeat;
+  background-position: center-center;
+  background-size: cover;
+}
+
+/* ---------------------------------------- */
+/* Elementos do footer */
+
+@media screen and (max-width: 765px){
+  footer div.footer-container div.footer-info{
+    width: 95%;
+  }
+  footer div.footer-container div.footer-info div.cartoes div.footer-img-cartoes{
+    max-width: 300px;
+  }
+}
+
+
+
+
+

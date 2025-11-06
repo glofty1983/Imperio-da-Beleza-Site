@@ -1,0 +1,434 @@
+/*
+#593537
+#905E5E
+#8A5955
+#664142
+#8D6062
+
+/* Color Theme Swatches in Hex */
+.Tema-de-cores-maquiagem-1-hex { color: #593537; }
+.Tema-de-cores-maquiagem-2-hex { color: #905E5E; }
+.Tema-de-cores-maquiagem-3-hex { color: #8A5955; }
+.Tema-de-cores-maquiagem-4-hex { color: #664142; }
+.Tema-de-cores-maquiagem-5-hex { color: #8D6062; }
+
+/* Color Theme Swatches in RGBA */
+.Tema-de-cores-maquiagem-1-rgba { color: rgba(89, 52, 54, 1); }
+.Tema-de-cores-maquiagem-2-rgba { color: rgba(144, 93, 93, 1); }
+.Tema-de-cores-maquiagem-3-rgba { color: rgba(137, 89, 84, 1); }
+.Tema-de-cores-maquiagem-4-rgba { color: rgba(102, 65, 66, 1); }
+.Tema-de-cores-maquiagem-5-rgba { color: rgba(140, 96, 98, 1); }
+
+/* Color Theme Swatches in HSLA */
+.Tema-de-cores-maquiagem-1-hsla { color: hsla(356, 25, 27, 1); }
+.Tema-de-cores-maquiagem-2-hsla { color: hsla(0, 21, 46, 1); }
+.Tema-de-cores-maquiagem-3-hsla { color: hsla(4, 23, 43, 1); }
+.Tema-de-cores-maquiagem-4-hsla { color: hsla(358, 22, 32, 1); }
+.Tema-de-cores-maquiagem-5-hsla { color: hsla(357, 18, 46, 1); }
+
+*/
+
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+
+}
+
+body {overflow-x: hidden;}
+
+/* ::-webkit-scrollbar { */
+    /* display: none; */
+    /* scrollbar-width: none; */
+  /* } */
+
+h1{
+  font-family: 'Mynerve', cursive;
+  text-shadow: 4px 4px 6px #000;
+  font-weight: 700;
+  font-size: max(60px, 5.2vw);
+}
+
+h2{
+  font-family: 'Roboto', cursive;
+  text-shadow: 4px 4px 6px #464646;
+  font-weight: 700;
+  font-size: max(60px, 2.8vw);
+}
+
+
+.boogaloo-regular {
+  font-family: "Boogaloo", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.roboto-bold {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:"width" 100;
+}
+
+.mynerve-regular {
+  font-family: "Mynerve", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.henny-penny-regular {
+  font-family: "Henny Penny", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+header{
+  
+  max-width: 100%;
+  height: 90vh;
+  background: linear-gradient(rgba(0, 0, 0,0.9), rgba(0, 0, 0,0.5)) , url('../images/HeaderCapa1.jpg');
+  background-repeat: no-repeat;
+  background-position: center-center;
+  background-size: cover;
+  position: relative;
+
+}
+
+header nav#nav-esquerda div#logo{
+  max-width: 200px;
+  max-height: 200px;
+  margin-left: 0rem;
+
+}
+
+header nav#nav-esquerda div#logo img{
+  max-width: 200px;
+  max-height: 200px;
+
+}
+
+header nav#nav-esquerda{
+  display: flex;
+  flex-flow: row;
+  align-items: center;
+  
+}
+
+/* menu hamburguer */
+
+header nav#nav-esquerda ul#icone-menu{
+   display: none;
+}
+header nav#nav-esquerda ul#icone-menu li{
+   list-style: none;
+}
+
+header nav#nav-esquerda ul#icone-menu li ion-icon{
+  font-size: 70px;
+  color: #fff;
+  margin-right: 7rem;
+}
+
+header nav#nav-esquerda ul#menu-principal{
+  margin-left: 7rem;
+  display: flex;
+  flex-flow: row wrap;
+  flex-direction: row wrap;
+}
+
+header nav#nav-esquerda ul#menu-principal li{
+  list-style: none;
+  margin-right: 7rem;
+}
+
+header nav#nav-esquerda ul#menu-principal li a{
+  text-decoration: none;
+  color: #fff;
+  font-size: 100;
+  text-shadow: 4px 6px 10px #000;
+  padding-bottom: 10px;
+  transition: .3s ease-out;
+}
+
+header nav#nav-esquerda ul#menu-principal li a:hover{
+  border-bottom: 1px solid #fff;
+  opacity: .6;
+  border-bottom: 1px solid #fff;
+}
+
+/*_______________________Chamada____________________*/
+
+header div.chamada{
+  position: absolute;
+  width: 100%;
+  height: 300px;
+  text-align: center;
+  top: 70%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+header div.chamada h1{
+  color: #fff;
+  font-size: 80px;
+  
+  animation-name: HeaderH1-moverParaDireita;
+  animation-duration: 4s;
+  animation-timing-function: ease-out;
+
+
+
+}
+
+header div.chamada h2{
+  color: #d9c589;
+  margin-bottom: 55px;
+
+
+  animation-name: HeaderH2-moverParaEsquerda;
+  animation-duration: 4s;
+  animation-timing-function: ease-out;
+
+}
+
+/* ----------botão de chamada-----------*/
+
+div.chamada a{
+  font-size: max(16px, 1.8vw);
+  color: #fff;
+  text-decoration: none;
+  padding: 20px 80px;
+  margin-top: 30px;
+  border-radius: 50px;
+  font-weight: 600;
+  background: linear-gradient(rgba(217,197,137,1) 0%, rgba(140,28,58,1) 50%,rgba(140,28,58,1) 100%);
+  display: inline-block;
+
+  animation-name: HeaderA-moverParaCima;
+  animation-duration: 2s;
+  animation-delay: 2s;
+  animation-timing-function: ease-out;
+  animation-fill-mode: backwards;
+  transition: .3s ease-out;
+
+}
+
+div.chamada a:hover{
+  opacity: .8;
+}
+
+/* seção SOBRE -------*/
+
+section.sobre{
+  max-width: 100%;
+  padding-top: 60px;
+  padding-bottom: 30px;
+  margin-bottom: 0px;
+  text-align: center;
+  background-color: #d9c589;
+}
+
+section.sobre div.sobre-mestre{
+  text-align: center;
+  margin-bottom: 40px;
+
+}
+
+section.sobre div.sobre-mestre img{
+  border: 4px solid #1b0a7a;
+}
+
+/************* Seçao Mulheres merecem*********/
+
+section.solucao{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-top: 5px solid #45858c;
+  border-bottom: 5px solid #45858c;
+  padding-top: 20px;
+  padding-bottom: 40px;
+  margin-bottom: 60px;
+
+  background-color: #dd8686;
+}
+
+section.solucao h2{
+  margin-top: 40px;
+  margin-bottom: 50px;
+  max-width: 950px;
+  text-align: center;
+  color: #fff;
+  font-size: max(22px,2.8vw);
+
+}
+
+section.solucao div.solucao-mestre{
+  width: 100%;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+section.solucao div.solucao-mestre div.solucao-texto{
+  max-width: 800px;
+  text-align: left;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+section.solucao div.solucao-mestre div.solucao-texto p{
+  width: 95%;
+  margin: auto;
+  color: #fff;
+  text-shadow: 2px 2px 5px #030000;
+  font-size: max(16px 1vw);
+}
+
+section.solucao div.solucao-mestre div.solucao-img{
+  max-width: 500px;
+}
+section.solucao div.solucao-mestre div.solucao-img img{
+  max-width: 100%;
+}
+
+/*------- Section Makes-------*/
+
+section.makes{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* padding-top: 10px; */
+  /* padding-bottom: 10px; */
+  margin-bottom: 60px; 
+  /* background-color: #f189a3; */
+
+}
+
+section.makes h2{
+  margin-top: 40px; 
+  margin-bottom: 40px;
+  max-width: 850px;
+  font-size: max(22px, 2.8vw);
+  text-align: center;
+  color: #7a0e17;
+}
+
+section.makes div.makes-container{
+  width: 80%;
+  
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+/* Foooterr elementos  ----*/
+
+footer{
+  width: 100%;
+  background-color: #a06046;
+  padding-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+}
+
+footer div.footer-container{
+  width: 100%;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+footer div.footer-container div.logo-footer{
+  width: 150px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  cursor: pointer;
+
+}
+
+footer div.footer-container div.logo-footer img{
+  max-width: 100%;
+}
+
+footer div.footer-container div.footer-info{
+  width: 70%;
+  margin-bottom: 50px;
+  padding-top: 50px;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-around;
+  align-items: center;
+}
+
+footer div.footer-container div.footer-info nav.nav-footer ul{
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 2rem;
+}
+footer div.footer-container div.footer-info nav.nav-footer ul li{
+  list-style: none;
+  margin-bottom: 15px;
+}
+
+footer div.footer-container div.footer-info nav.nav-footer ul li a{
+  text-decoration: none;
+  color: #fff;
+  font-size: 110%;
+  padding: 10px 15px;
+  transition: .3s ease-out;
+}
+
+footer div.footer-container div.footer-info nav.nav-footer ul li a:hover{
+  border: 2px solid #d9c589;
+}
+
+footer div.footer-container div.footer-info div.cartoes{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+}
+footer div.footer-container div.footer-info div.cartoes span{
+  font-family: 'Roboto', sans-serif;
+  columns: #fff;
+  font-size: max(16px, 1.5vw);
+  margin-top: 15px;
+}
+
+footer div.footer-container div.footer-info div.cartoes div.footer-img-cartoes{
+  max-width: 100%;
+
+}
+
+footer span.autorais{
+  color: #fff;
+  font-size: max(14px, .8vw);
+  margin-top: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
